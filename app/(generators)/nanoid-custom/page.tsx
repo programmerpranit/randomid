@@ -5,12 +5,12 @@ export const metadata: Metadata = {
   title: "NanoID Custom Generator - Custom Alphabet & Length",
   description: "Generate custom NanoID identifiers instantly. Specify custom alphabet and length for compatibility and branding. Free online NanoID Custom generator.",
   alternates: {
-    canonical: "https://randomid.app/nanoid-custom",
+    canonical: "https://randomid.pranitpatil.com/nanoid-custom",
   },
   openGraph: {
     type: "website",
     locale: "en_US",
-    url: "https://randomid.app/nanoid-custom",
+    url: "https://randomid.pranitpatil.com/nanoid-custom",
     siteName: "Random ID Generator",
     title: "NanoID Custom Generator - Custom Alphabet & Length",
     description: "Generate custom NanoID identifiers instantly. Specify custom alphabet and length for compatibility and branding. Free online NanoID Custom generator.",
@@ -37,7 +37,7 @@ const structuredData = {
   "@type": "WebApplication",
   name: "NanoID Custom Generator",
   description: "Generate custom NanoID identifiers instantly. Specify custom alphabet and length for compatibility and branding. Free online NanoID Custom generator.",
-  url: "https://randomid.app/nanoid-custom",
+  url: "https://randomid.pranitpatil.com/nanoid-custom",
   applicationCategory: "DeveloperApplication",
   operatingSystem: "Any",
   offers: {

@@ -9,7 +9,7 @@ export default function robots(): MetadataRoute.Robots {
         disallow: [],
       },
     ],
-    sitemap: "https://randomid.app/sitemap.xml",
+    sitemap: "https://randomid.pranitpatil.com/sitemap.xml",
   };
 }
 

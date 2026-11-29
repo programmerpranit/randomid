@@ -5,12 +5,12 @@ export const metadata: Metadata = {
   title: "UUID v4 Generator - Random UUID",
   description: "Generate UUID v4 (random) identifiers instantly. The most commonly used UUID version with 122 random bits. Free online UUID v4 generator.",
   alternates: {
-    canonical: "https://randomid.app/uuid/v4",
+    canonical: "https://randomid.pranitpatil.com/uuid/v4",
   },
   openGraph: {
     type: "website",
     locale: "en_US",
-    url: "https://randomid.app/uuid/v4",
+    url: "https://randomid.pranitpatil.com/uuid/v4",
     siteName: "Random ID Generator",
     title: "UUID v4 Generator - Random UUID",
     description: "Generate UUID v4 (random) identifiers instantly. The most commonly used UUID version with 122 random bits. Free online UUID v4 generator.",
@@ -37,7 +37,7 @@ const structuredData = {
   "@type": "WebApplication",
   name: "UUID v4 Generator",
   description: "Generate UUID v4 (random) identifiers instantly. The most commonly used UUID version with 122 random bits. Free online UUID v4 generator.",
-  url: "https://randomid.app/uuid/v4",
+  url: "https://randomid.pranitpatil.com/uuid/v4",
   applicationCategory: "DeveloperApplication",
   operatingSystem: "Any",
   offers: {

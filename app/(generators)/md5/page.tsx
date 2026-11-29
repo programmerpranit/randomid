@@ -5,12 +5,12 @@ export const metadata: Metadata = {
   title: "MD5 ID Generator - MD5 Hash Identifier",
   description: "Generate MD5 hash-based identifiers instantly. 128-bit hash values (not secure for cryptography). Free online MD5 ID generator.",
   alternates: {
-    canonical: "https://randomid.app/md5",
+    canonical: "https://randomid.pranitpatil.com/md5",
   },
   openGraph: {
     type: "website",
     locale: "en_US",
-    url: "https://randomid.app/md5",
+    url: "https://randomid.pranitpatil.com/md5",
     siteName: "Random ID Generator",
     title: "MD5 ID Generator - MD5 Hash Identifier",
     description: "Generate MD5 hash-based identifiers instantly. 128-bit hash values (not secure for cryptography). Free online MD5 ID generator.",
@@ -37,7 +37,7 @@ const structuredData = {
   "@type": "WebApplication",
   name: "MD5 ID Generator",
   description: "Generate MD5 hash-based identifiers instantly. 128-bit hash values (not secure for cryptography). Free online MD5 ID generator.",
-  url: "https://randomid.app/md5",
+  url: "https://randomid.pranitpatil.com/md5",
   applicationCategory: "DeveloperApplication",
   operatingSystem: "Any",
   offers: {

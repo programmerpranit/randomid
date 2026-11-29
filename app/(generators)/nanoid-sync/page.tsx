@@ -5,12 +5,12 @@ export const metadata: Metadata = {
   title: "NanoID Sync Generator - Synchronous URL-safe ID",
   description: "Generate NanoID identifiers synchronously instantly. Immediate generation without async operations. Free online NanoID Sync generator.",
   alternates: {
-    canonical: "https://randomid.app/nanoid-sync",
+    canonical: "https://randomid.pranitpatil.com/nanoid-sync",
   },
   openGraph: {
     type: "website",
     locale: "en_US",
-    url: "https://randomid.app/nanoid-sync",
+    url: "https://randomid.pranitpatil.com/nanoid-sync",
     siteName: "Random ID Generator",
     title: "NanoID Sync Generator - Synchronous URL-safe ID",
     description: "Generate NanoID identifiers synchronously instantly. Immediate generation without async operations. Free online NanoID Sync generator.",
@@ -37,7 +37,7 @@ const structuredData = {
   "@type": "WebApplication",
   name: "NanoID Sync Generator",
   description: "Generate NanoID identifiers synchronously instantly. Immediate generation without async operations. Free online NanoID Sync generator.",
-  url: "https://randomid.app/nanoid-sync",
+  url: "https://randomid.pranitpatil.com/nanoid-sync",
   applicationCategory: "DeveloperApplication",
   operatingSystem: "Any",
   offers: {

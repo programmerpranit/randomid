@@ -5,12 +5,12 @@ export const metadata: Metadata = {
   title: "ShortID Generator - Compact Unique Identifier",
   description: "Generate ShortID identifiers instantly. Compact, URL-safe unique identifiers with customizable length. Free online ShortID generator.",
   alternates: {
-    canonical: "https://randomid.app/shortid",
+    canonical: "https://randomid.pranitpatil.com/shortid",
   },
   openGraph: {
     type: "website",
     locale: "en_US",
-    url: "https://randomid.app/shortid",
+    url: "https://randomid.pranitpatil.com/shortid",
     siteName: "Random ID Generator",
     title: "ShortID Generator - Compact Unique Identifier",
     description: "Generate ShortID identifiers instantly. Compact, URL-safe unique identifiers with customizable length. Free online ShortID generator.",
@@ -37,7 +37,7 @@ const structuredData = {
   "@type": "WebApplication",
   name: "ShortID Generator",
   description: "Generate ShortID identifiers instantly. Compact, URL-safe unique identifiers with customizable length. Free online ShortID generator.",
-  url: "https://randomid.app/shortid",
+  url: "https://randomid.pranitpatil.com/shortid",
   applicationCategory: "DeveloperApplication",
   operatingSystem: "Any",
   offers: {

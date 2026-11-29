@@ -5,12 +5,12 @@ export const metadata: Metadata = {
   title: "Suffixed ID Generator - Custom Suffix ID",
   description: "Generate Suffixed ID identifiers instantly. Combine random prefix with custom suffix for metadata and version indicators. Free online Suffixed ID generator.",
   alternates: {
-    canonical: "https://randomid.app/suffixed",
+    canonical: "https://randomid.pranitpatil.com/suffixed",
   },
   openGraph: {
     type: "website",
     locale: "en_US",
-    url: "https://randomid.app/suffixed",
+    url: "https://randomid.pranitpatil.com/suffixed",
     siteName: "Random ID Generator",
     title: "Suffixed ID Generator - Custom Suffix ID",
     description: "Generate Suffixed ID identifiers instantly. Combine random prefix with custom suffix for metadata and version indicators. Free online Suffixed ID generator.",
@@ -37,7 +37,7 @@ const structuredData = {
   "@type": "WebApplication",
   name: "Suffixed ID Generator",
   description: "Generate Suffixed ID identifiers instantly. Combine random prefix with custom suffix for metadata and version indicators. Free online Suffixed ID generator.",
-  url: "https://randomid.app/suffixed",
+  url: "https://randomid.pranitpatil.com/suffixed",
   applicationCategory: "DeveloperApplication",
   operatingSystem: "Any",
   offers: {

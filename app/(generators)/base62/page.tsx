@@ -5,12 +5,12 @@ export const metadata: Metadata = {
   title: "Base62 ID Generator - Base62 Encoded Random Number",
   description: "Generate Base62-encoded random identifiers instantly. Compact, URL-safe alphanumeric encoding. Free online Base62 ID generator.",
   alternates: {
-    canonical: "https://randomid.app/base62",
+    canonical: "https://randomid.pranitpatil.com/base62",
   },
   openGraph: {
     type: "website",
     locale: "en_US",
-    url: "https://randomid.app/base62",
+    url: "https://randomid.pranitpatil.com/base62",
     siteName: "Random ID Generator",
     title: "Base62 ID Generator - Base62 Encoded Random Number",
     description: "Generate Base62-encoded random identifiers instantly. Compact, URL-safe alphanumeric encoding. Free online Base62 ID generator.",
@@ -37,7 +37,7 @@ const structuredData = {
   "@type": "WebApplication",
   name: "Base62 ID Generator",
   description: "Generate Base62-encoded random identifiers instantly. Compact, URL-safe alphanumeric encoding. Free online Base62 ID generator.",
-  url: "https://randomid.app/base62",
+  url: "https://randomid.pranitpatil.com/base62",
   applicationCategory: "DeveloperApplication",
   operatingSystem: "Any",
   offers: {

@@ -5,12 +5,12 @@ export const metadata: Metadata = {
   title: "CUID Generator - Collision-resistant Unique ID",
   description: "Generate CUID (Collision-resistant Unique Identifier) instantly. Secure, URL-safe IDs optimized for horizontal scaling. Free online CUID generator.",
   alternates: {
-    canonical: "https://randomid.app/cuid",
+    canonical: "https://randomid.pranitpatil.com/cuid",
   },
   openGraph: {
     type: "website",
     locale: "en_US",
-    url: "https://randomid.app/cuid",
+    url: "https://randomid.pranitpatil.com/cuid",
     siteName: "Random ID Generator",
     title: "CUID Generator - Collision-resistant Unique ID",
     description: "Generate CUID (Collision-resistant Unique Identifier) instantly. Secure, URL-safe IDs optimized for horizontal scaling. Free online CUID generator.",
@@ -37,7 +37,7 @@ const structuredData = {
   "@type": "WebApplication",
   name: "CUID Generator",
   description: "Generate CUID (Collision-resistant Unique Identifier) instantly. Secure, URL-safe IDs optimized for horizontal scaling. Free online CUID generator.",
-  url: "https://randomid.app/cuid",
+  url: "https://randomid.pranitpatil.com/cuid",
   applicationCategory: "DeveloperApplication",
   operatingSystem: "Any",
   offers: {

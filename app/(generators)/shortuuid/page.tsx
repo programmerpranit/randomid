@@ -5,12 +5,12 @@ export const metadata: Metadata = {
   title: "ShortUUID Generator - Shortened UUID",
   description: "Generate ShortUUID identifiers instantly. Compact, URL-friendly UUID representation using Base58 encoding. Free online ShortUUID generator.",
   alternates: {
-    canonical: "https://randomid.app/shortuuid",
+    canonical: "https://randomid.pranitpatil.com/shortuuid",
   },
   openGraph: {
     type: "website",
     locale: "en_US",
-    url: "https://randomid.app/shortuuid",
+    url: "https://randomid.pranitpatil.com/shortuuid",
     siteName: "Random ID Generator",
     title: "ShortUUID Generator - Shortened UUID",
     description: "Generate ShortUUID identifiers instantly. Compact, URL-friendly UUID representation using Base58 encoding. Free online ShortUUID generator.",
@@ -37,7 +37,7 @@ const structuredData = {
   "@type": "WebApplication",
   name: "ShortUUID Generator",
   description: "Generate ShortUUID identifiers instantly. Compact, URL-friendly UUID representation using Base58 encoding. Free online ShortUUID generator.",
-  url: "https://randomid.app/shortuuid",
+  url: "https://randomid.pranitpatil.com/shortuuid",
   applicationCategory: "DeveloperApplication",
   operatingSystem: "Any",
   offers: {

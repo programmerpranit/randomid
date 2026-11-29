@@ -5,12 +5,12 @@ export const metadata: Metadata = {
   title: "Haikunator ID Generator - Haiku-style Identifier",
   description: "Generate Haikunator ID identifiers instantly. Memorable, haiku-like identifiers in adjective-noun-number format. Free online Haikunator ID generator.",
   alternates: {
-    canonical: "https://randomid.app/haikunator",
+    canonical: "https://randomid.pranitpatil.com/haikunator",
   },
   openGraph: {
     type: "website",
     locale: "en_US",
-    url: "https://randomid.app/haikunator",
+    url: "https://randomid.pranitpatil.com/haikunator",
     siteName: "Random ID Generator",
     title: "Haikunator ID Generator - Haiku-style Identifier",
     description: "Generate Haikunator ID identifiers instantly. Memorable, haiku-like identifiers in adjective-noun-number format. Free online Haikunator ID generator.",
@@ -37,7 +37,7 @@ const structuredData = {
   "@type": "WebApplication",
   name: "Haikunator ID Generator",
   description: "Generate Haikunator ID identifiers instantly. Memorable, haiku-like identifiers in adjective-noun-number format. Free online Haikunator ID generator.",
-  url: "https://randomid.app/haikunator",
+  url: "https://randomid.pranitpatil.com/haikunator",
   applicationCategory: "DeveloperApplication",
   operatingSystem: "Any",
   offers: {

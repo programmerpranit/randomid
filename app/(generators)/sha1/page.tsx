@@ -5,12 +5,12 @@ export const metadata: Metadata = {
   title: "SHA-1 ID Generator - SHA-1 Hash Identifier",
   description: "Generate SHA-1 hash-based identifiers instantly. 160-bit hash values (cryptographically broken, use SHA-256 for security). Free online SHA-1 ID generator.",
   alternates: {
-    canonical: "https://randomid.app/sha1",
+    canonical: "https://randomid.pranitpatil.com/sha1",
   },
   openGraph: {
     type: "website",
     locale: "en_US",
-    url: "https://randomid.app/sha1",
+    url: "https://randomid.pranitpatil.com/sha1",
     siteName: "Random ID Generator",
     title: "SHA-1 ID Generator - SHA-1 Hash Identifier",
     description: "Generate SHA-1 hash-based identifiers instantly. 160-bit hash values (cryptographically broken, use SHA-256 for security). Free online SHA-1 ID generator.",
@@ -37,7 +37,7 @@ const structuredData = {
   "@type": "WebApplication",
   name: "SHA-1 ID Generator",
   description: "Generate SHA-1 hash-based identifiers instantly. 160-bit hash values (cryptographically broken, use SHA-256 for security). Free online SHA-1 ID generator.",
-  url: "https://randomid.app/sha1",
+  url: "https://randomid.pranitpatil.com/sha1",
   applicationCategory: "DeveloperApplication",
   operatingSystem: "Any",
   offers: {

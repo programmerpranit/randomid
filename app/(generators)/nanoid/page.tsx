@@ -5,12 +5,12 @@ export const metadata: Metadata = {
   title: "NanoID Generator - URL-safe Unique ID",
   description: "Generate NanoID identifiers instantly. Small, URL-safe, cryptographically strong unique string IDs. Perfect for URLs and database keys. Free online NanoID generator.",
   alternates: {
-    canonical: "https://randomid.app/nanoid",
+    canonical: "https://randomid.pranitpatil.com/nanoid",
   },
   openGraph: {
     type: "website",
     locale: "en_US",
-    url: "https://randomid.app/nanoid",
+    url: "https://randomid.pranitpatil.com/nanoid",
     siteName: "Random ID Generator",
     title: "NanoID Generator - URL-safe Unique ID",
     description: "Generate NanoID identifiers instantly. Small, URL-safe, cryptographically strong unique string IDs. Perfect for URLs and database keys. Free online NanoID generator.",
@@ -37,7 +37,7 @@ const structuredData = {
   "@type": "WebApplication",
   name: "NanoID Generator",
   description: "Generate NanoID identifiers instantly. Small, URL-safe, cryptographically strong unique string IDs. Perfect for URLs and database keys. Free online NanoID generator.",
-  url: "https://randomid.app/nanoid",
+  url: "https://randomid.pranitpatil.com/nanoid",
   applicationCategory: "DeveloperApplication",
   operatingSystem: "Any",
   offers: {

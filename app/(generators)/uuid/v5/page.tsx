@@ -5,12 +5,12 @@ export const metadata: Metadata = {
   title: "UUID v5 Generator - Name-based UUID (SHA-1)",
   description: "Generate UUID v5 identifiers instantly. Name-based UUIDs using SHA-1 hashing (deterministic, preferred over v3). Free online UUID v5 generator.",
   alternates: {
-    canonical: "https://randomid.app/uuid/v5",
+    canonical: "https://randomid.pranitpatil.com/uuid/v5",
   },
   openGraph: {
     type: "website",
     locale: "en_US",
-    url: "https://randomid.app/uuid/v5",
+    url: "https://randomid.pranitpatil.com/uuid/v5",
     siteName: "Random ID Generator",
     title: "UUID v5 Generator - Name-based UUID (SHA-1)",
     description: "Generate UUID v5 identifiers instantly. Name-based UUIDs using SHA-1 hashing (deterministic, preferred over v3). Free online UUID v5 generator.",
@@ -37,7 +37,7 @@ const structuredData = {
   "@type": "WebApplication",
   name: "UUID v5 Generator",
   description: "Generate UUID v5 identifiers instantly. Name-based UUIDs using SHA-1 hashing (deterministic, preferred over v3). Free online UUID v5 generator.",
-  url: "https://randomid.app/uuid/v5",
+  url: "https://randomid.pranitpatil.com/uuid/v5",
   applicationCategory: "DeveloperApplication",
   operatingSystem: "Any",
   offers: {

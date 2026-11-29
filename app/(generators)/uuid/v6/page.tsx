@@ -5,12 +5,12 @@ export const metadata: Metadata = {
   title: "UUID v6 Generator - Time-ordered UUID",
   description: "Generate UUID v6 identifiers instantly. Time-ordered UUIDs for better database indexing (RFC 4122 draft). Free online UUID v6 generator.",
   alternates: {
-    canonical: "https://randomid.app/uuid/v6",
+    canonical: "https://randomid.pranitpatil.com/uuid/v6",
   },
   openGraph: {
     type: "website",
     locale: "en_US",
-    url: "https://randomid.app/uuid/v6",
+    url: "https://randomid.pranitpatil.com/uuid/v6",
     siteName: "Random ID Generator",
     title: "UUID v6 Generator - Time-ordered UUID",
     description: "Generate UUID v6 identifiers instantly. Time-ordered UUIDs for better database indexing (RFC 4122 draft). Free online UUID v6 generator.",
@@ -37,7 +37,7 @@ const structuredData = {
   "@type": "WebApplication",
   name: "UUID v6 Generator",
   description: "Generate UUID v6 identifiers instantly. Time-ordered UUIDs for better database indexing (RFC 4122 draft). Free online UUID v6 generator.",
-  url: "https://randomid.app/uuid/v6",
+  url: "https://randomid.pranitpatil.com/uuid/v6",
   applicationCategory: "DeveloperApplication",
   operatingSystem: "Any",
   offers: {

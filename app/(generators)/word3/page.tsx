@@ -5,12 +5,12 @@ export const metadata: Metadata = {
   title: "3-Word ID Generator - Three-word Identifier",
   description: "Generate 3-Word ID identifiers instantly. Memorable, human-readable three-word combinations. Free online 3-Word ID generator.",
   alternates: {
-    canonical: "https://randomid.app/word3",
+    canonical: "https://randomid.pranitpatil.com/word3",
   },
   openGraph: {
     type: "website",
     locale: "en_US",
-    url: "https://randomid.app/word3",
+    url: "https://randomid.pranitpatil.com/word3",
     siteName: "Random ID Generator",
     title: "3-Word ID Generator - Three-word Identifier",
     description: "Generate 3-Word ID identifiers instantly. Memorable, human-readable three-word combinations. Free online 3-Word ID generator.",
@@ -37,7 +37,7 @@ const structuredData = {
   "@type": "WebApplication",
   name: "3-Word ID Generator",
   description: "Generate 3-Word ID identifiers instantly. Memorable, human-readable three-word combinations. Free online 3-Word ID generator.",
-  url: "https://randomid.app/word3",
+  url: "https://randomid.pranitpatil.com/word3",
   applicationCategory: "DeveloperApplication",
   operatingSystem: "Any",
   offers: {

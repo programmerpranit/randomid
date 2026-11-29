@@ -5,12 +5,12 @@ export const metadata: Metadata = {
   title: "Base36 ID Generator - Base36 Encoded Random Number",
   description: "Generate Base36-encoded random identifiers instantly. Compact, case-insensitive alphanumeric encoding. Free online Base36 ID generator.",
   alternates: {
-    canonical: "https://randomid.app/base36",
+    canonical: "https://randomid.pranitpatil.com/base36",
   },
   openGraph: {
     type: "website",
     locale: "en_US",
-    url: "https://randomid.app/base36",
+    url: "https://randomid.pranitpatil.com/base36",
     siteName: "Random ID Generator",
     title: "Base36 ID Generator - Base36 Encoded Random Number",
     description: "Generate Base36-encoded random identifiers instantly. Compact, case-insensitive alphanumeric encoding. Free online Base36 ID generator.",
@@ -37,7 +37,7 @@ const structuredData = {
   "@type": "WebApplication",
   name: "Base36 ID Generator",
   description: "Generate Base36-encoded random identifiers instantly. Compact, case-insensitive alphanumeric encoding. Free online Base36 ID generator.",
-  url: "https://randomid.app/base36",
+  url: "https://randomid.pranitpatil.com/base36",
   applicationCategory: "DeveloperApplication",
   operatingSystem: "Any",
   offers: {

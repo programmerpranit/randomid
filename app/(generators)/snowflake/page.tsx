@@ -5,12 +5,12 @@ export const metadata: Metadata = {
   title: "Snowflake ID Generator - Twitter Snowflake ID",
   description: "Generate Snowflake ID identifiers instantly. 64-bit time-ordered unique identifiers used by Twitter. Free online Snowflake ID generator.",
   alternates: {
-    canonical: "https://randomid.app/snowflake",
+    canonical: "https://randomid.pranitpatil.com/snowflake",
   },
   openGraph: {
     type: "website",
     locale: "en_US",
-    url: "https://randomid.app/snowflake",
+    url: "https://randomid.pranitpatil.com/snowflake",
     siteName: "Random ID Generator",
     title: "Snowflake ID Generator - Twitter Snowflake ID",
     description: "Generate Snowflake ID identifiers instantly. 64-bit time-ordered unique identifiers used by Twitter. Free online Snowflake ID generator.",
@@ -37,7 +37,7 @@ const structuredData = {
   "@type": "WebApplication",
   name: "Snowflake ID Generator",
   description: "Generate Snowflake ID identifiers instantly. 64-bit time-ordered unique identifiers used by Twitter. Free online Snowflake ID generator.",
-  url: "https://randomid.app/snowflake",
+  url: "https://randomid.pranitpatil.com/snowflake",
   applicationCategory: "DeveloperApplication",
   operatingSystem: "Any",
   offers: {

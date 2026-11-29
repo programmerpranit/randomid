@@ -5,12 +5,12 @@ export const metadata: Metadata = {
   title: "Base58 ID Generator - Base58 Encoded Random Bytes",
   description: "Generate Base58-encoded random identifiers instantly. Compact, URL-safe encoding without ambiguous characters. Free online Base58 ID generator.",
   alternates: {
-    canonical: "https://randomid.app/base58",
+    canonical: "https://randomid.pranitpatil.com/base58",
   },
   openGraph: {
     type: "website",
     locale: "en_US",
-    url: "https://randomid.app/base58",
+    url: "https://randomid.pranitpatil.com/base58",
     siteName: "Random ID Generator",
     title: "Base58 ID Generator - Base58 Encoded Random Bytes",
     description: "Generate Base58-encoded random identifiers instantly. Compact, URL-safe encoding without ambiguous characters. Free online Base58 ID generator.",
@@ -37,7 +37,7 @@ const structuredData = {
   "@type": "WebApplication",
   name: "Base58 ID Generator",
   description: "Generate Base58-encoded random identifiers instantly. Compact, URL-safe encoding without ambiguous characters. Free online Base58 ID generator.",
-  url: "https://randomid.app/base58",
+  url: "https://randomid.pranitpatil.com/base58",
   applicationCategory: "DeveloperApplication",
   operatingSystem: "Any",
   offers: {

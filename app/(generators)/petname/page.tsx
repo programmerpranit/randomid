@@ -5,12 +5,12 @@ export const metadata: Metadata = {
   title: "Petname ID Generator - Human-readable Identifier",
   description: "Generate Petname ID identifiers instantly. Human-readable, memorable identifiers from word combinations. Free online Petname ID generator.",
   alternates: {
-    canonical: "https://randomid.app/petname",
+    canonical: "https://randomid.pranitpatil.com/petname",
   },
   openGraph: {
     type: "website",
     locale: "en_US",
-    url: "https://randomid.app/petname",
+    url: "https://randomid.pranitpatil.com/petname",
     siteName: "Random ID Generator",
     title: "Petname ID Generator - Human-readable Identifier",
     description: "Generate Petname ID identifiers instantly. Human-readable, memorable identifiers from word combinations. Free online Petname ID generator.",
@@ -37,7 +37,7 @@ const structuredData = {
   "@type": "WebApplication",
   name: "Petname ID Generator",
   description: "Generate Petname ID identifiers instantly. Human-readable, memorable identifiers from word combinations. Free online Petname ID generator.",
-  url: "https://randomid.app/petname",
+  url: "https://randomid.pranitpatil.com/petname",
   applicationCategory: "DeveloperApplication",
   operatingSystem: "Any",
   offers: {

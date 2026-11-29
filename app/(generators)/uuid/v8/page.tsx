@@ -5,12 +5,12 @@ export const metadata: Metadata = {
   title: "UUID v8 Generator - Custom Implementation UUID",
   description: "Generate UUID v8 identifiers instantly. Custom, implementation-specific UUIDs for vendor-specific schemes. Free online UUID v8 generator.",
   alternates: {
-    canonical: "https://randomid.app/uuid/v8",
+    canonical: "https://randomid.pranitpatil.com/uuid/v8",
   },
   openGraph: {
     type: "website",
     locale: "en_US",
-    url: "https://randomid.app/uuid/v8",
+    url: "https://randomid.pranitpatil.com/uuid/v8",
     siteName: "Random ID Generator",
     title: "UUID v8 Generator - Custom Implementation UUID",
     description: "Generate UUID v8 identifiers instantly. Custom, implementation-specific UUIDs for vendor-specific schemes. Free online UUID v8 generator.",
@@ -37,7 +37,7 @@ const structuredData = {
   "@type": "WebApplication",
   name: "UUID v8 Generator",
   description: "Generate UUID v8 identifiers instantly. Custom, implementation-specific UUIDs for vendor-specific schemes. Free online UUID v8 generator.",
-  url: "https://randomid.app/uuid/v8",
+  url: "https://randomid.pranitpatil.com/uuid/v8",
   applicationCategory: "DeveloperApplication",
   operatingSystem: "Any",
   offers: {

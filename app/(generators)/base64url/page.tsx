@@ -5,12 +5,12 @@ export const metadata: Metadata = {
   title: "Base64URL ID Generator - URL-safe Base64",
   description: "Generate Base64URL-encoded random identifiers instantly. URL-safe variant of Base64, perfect for URLs and JWT tokens. Free online Base64URL ID generator.",
   alternates: {
-    canonical: "https://randomid.app/base64url",
+    canonical: "https://randomid.pranitpatil.com/base64url",
   },
   openGraph: {
     type: "website",
     locale: "en_US",
-    url: "https://randomid.app/base64url",
+    url: "https://randomid.pranitpatil.com/base64url",
     siteName: "Random ID Generator",
     title: "Base64URL ID Generator - URL-safe Base64",
     description: "Generate Base64URL-encoded random identifiers instantly. URL-safe variant of Base64, perfect for URLs and JWT tokens. Free online Base64URL ID generator.",
@@ -37,7 +37,7 @@ const structuredData = {
   "@type": "WebApplication",
   name: "Base64URL ID Generator",
   description: "Generate Base64URL-encoded random identifiers instantly. URL-safe variant of Base64, perfect for URLs and JWT tokens. Free online Base64URL ID generator.",
-  url: "https://randomid.app/base64url",
+  url: "https://randomid.pranitpatil.com/base64url",
   applicationCategory: "DeveloperApplication",
   operatingSystem: "Any",
   offers: {

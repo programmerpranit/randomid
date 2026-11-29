@@ -4,7 +4,7 @@ export const metadata: Metadata = {
   title: "Privacy Policy",
   description: "Privacy policy for Random ID Generator, covering cookies, analytics, and advertising data practices.",
   alternates: {
-    canonical: "https://randomid.app/privacy",
+    canonical: "https://randomid.pranitpatil.com/privacy",
   },
 };
 

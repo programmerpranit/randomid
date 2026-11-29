@@ -5,12 +5,12 @@ export const metadata: Metadata = {
   title: "2-Word ID Generator - Two-word Identifier",
   description: "Generate 2-Word ID identifiers instantly. Memorable, human-readable two-word combinations. Free online 2-Word ID generator.",
   alternates: {
-    canonical: "https://randomid.app/word2",
+    canonical: "https://randomid.pranitpatil.com/word2",
   },
   openGraph: {
     type: "website",
     locale: "en_US",
-    url: "https://randomid.app/word2",
+    url: "https://randomid.pranitpatil.com/word2",
     siteName: "Random ID Generator",
     title: "2-Word ID Generator - Two-word Identifier",
     description: "Generate 2-Word ID identifiers instantly. Memorable, human-readable two-word combinations. Free online 2-Word ID generator.",
@@ -37,7 +37,7 @@ const structuredData = {
   "@type": "WebApplication",
   name: "2-Word ID Generator",
   description: "Generate 2-Word ID identifiers instantly. Memorable, human-readable two-word combinations. Free online 2-Word ID generator.",
-  url: "https://randomid.app/word2",
+  url: "https://randomid.pranitpatil.com/word2",
   applicationCategory: "DeveloperApplication",
   operatingSystem: "Any",
   offers: {

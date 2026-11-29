@@ -6,12 +6,12 @@ export const metadata: Metadata = {
   title: "Random ID Generator",
   description: "Generate unique identifiers instantly. Free online UUID, CUID, NanoID, and 50+ other ID generator formats.",
   alternates: {
-    canonical: "https://randomid.app",
+    canonical: "https://randomid.pranitpatil.com",
   },
   openGraph: {
     type: "website",
     locale: "en_US",
-    url: "https://randomid.app",
+    url: "https://randomid.pranitpatil.com",
     siteName: "Random ID Generator",
     title: "Random ID Generator - UUID, CUID, GUID, NanoID & More",
     description: "Generate unique identifiers instantly. Free online UUID, CUID, GUID, NanoID, and 50+ other ID generator formats. Copy to clipboard with one click.",
@@ -39,7 +39,7 @@ export default function Home() {
     "@type": "WebApplication",
     name: "Random ID Generator",
     description: "Generate unique identifiers instantly. Free online UUID, CUID, GUID, NanoID, and 50+ other ID generator formats.",
-    url: "https://randomid.app",
+    url: "https://randomid.pranitpatil.com",
     applicationCategory: "DeveloperApplication",
     operatingSystem: "Any",
     offers: {

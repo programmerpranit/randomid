@@ -5,12 +5,12 @@ export const metadata: Metadata = {
   title: "Crypto-Random Bytes Generator - Cryptographically Secure",
   description: "Generate cryptographically secure random bytes instantly. 32-byte (256-bit) secure random identifiers for keys and tokens. Free online Crypto-Random generator.",
   alternates: {
-    canonical: "https://randomid.app/crypto-random",
+    canonical: "https://randomid.pranitpatil.com/crypto-random",
   },
   openGraph: {
     type: "website",
     locale: "en_US",
-    url: "https://randomid.app/crypto-random",
+    url: "https://randomid.pranitpatil.com/crypto-random",
     siteName: "Random ID Generator",
     title: "Crypto-Random Bytes Generator - Cryptographically Secure",
     description: "Generate cryptographically secure random bytes instantly. 32-byte (256-bit) secure random identifiers for keys and tokens. Free online Crypto-Random generator.",
@@ -37,7 +37,7 @@ const structuredData = {
   "@type": "WebApplication",
   name: "Crypto-Random Bytes Generator",
   description: "Generate cryptographically secure random bytes instantly. 32-byte (256-bit) secure random identifiers for keys and tokens. Free online Crypto-Random generator.",
-  url: "https://randomid.app/crypto-random",
+  url: "https://randomid.pranitpatil.com/crypto-random",
   applicationCategory: "DeveloperApplication",
   operatingSystem: "Any",
   offers: {

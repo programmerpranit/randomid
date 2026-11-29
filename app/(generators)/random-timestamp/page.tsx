@@ -5,12 +5,12 @@ export const metadata: Metadata = {
   title: "Random Timestamp Generator - Random Unix Timestamp",
   description: "Generate random timestamp identifiers instantly. Random Unix timestamps for testing and anonymization. Free online Random Timestamp generator.",
   alternates: {
-    canonical: "https://randomid.app/random-timestamp",
+    canonical: "https://randomid.pranitpatil.com/random-timestamp",
   },
   openGraph: {
     type: "website",
     locale: "en_US",
-    url: "https://randomid.app/random-timestamp",
+    url: "https://randomid.pranitpatil.com/random-timestamp",
     siteName: "Random ID Generator",
     title: "Random Timestamp Generator - Random Unix Timestamp",
     description: "Generate random timestamp identifiers instantly. Random Unix timestamps for testing and anonymization. Free online Random Timestamp generator.",
@@ -37,7 +37,7 @@ const structuredData = {
   "@type": "WebApplication",
   name: "Random Timestamp Generator",
   description: "Generate random timestamp identifiers instantly. Random Unix timestamps for testing and anonymization. Free online Random Timestamp generator.",
-  url: "https://randomid.app/random-timestamp",
+  url: "https://randomid.pranitpatil.com/random-timestamp",
   applicationCategory: "DeveloperApplication",
   operatingSystem: "Any",
   offers: {

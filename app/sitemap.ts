@@ -2,7 +2,7 @@ import { MetadataRoute } from "next";
 import { allGenerators } from "./lib/generators";
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const baseUrl = "https://randomid.app";
+  const baseUrl = "https://randomid.pranitpatil.com";
 
   const routes = [
     { url: "", priority: 1.0, changeFrequency: "daily" as const },

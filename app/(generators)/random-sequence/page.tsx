@@ -5,12 +5,12 @@ export const metadata: Metadata = {
   title: "Random Sequence Generator - Custom Alphanumeric ID",
   description: "Generate random sequence identifiers instantly. Customizable length and character set for unique identifiers, codes, and tokens. Free online Random Sequence generator.",
   alternates: {
-    canonical: "https://randomid.app/random-sequence",
+    canonical: "https://randomid.pranitpatil.com/random-sequence",
   },
   openGraph: {
     type: "website",
     locale: "en_US",
-    url: "https://randomid.app/random-sequence",
+    url: "https://randomid.pranitpatil.com/random-sequence",
     siteName: "Random ID Generator",
     title: "Random Sequence Generator - Custom Alphanumeric ID",
     description: "Generate random sequence identifiers instantly. Customizable length and character set for unique identifiers, codes, and tokens. Free online Random Sequence generator.",
@@ -37,7 +37,7 @@ const structuredData = {
   "@type": "WebApplication",
   name: "Random Sequence Generator",
   description: "Generate random sequence identifiers instantly. Customizable length and character set for unique identifiers, codes, and tokens. Free online Random Sequence generator.",
-  url: "https://randomid.app/random-sequence",
+  url: "https://randomid.pranitpatil.com/random-sequence",
   applicationCategory: "DeveloperApplication",
   operatingSystem: "Any",
   offers: {

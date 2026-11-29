@@ -5,12 +5,12 @@ export const metadata: Metadata = {
   title: "Prefixed ID Generator - Custom Prefix ID",
   description: "Generate Prefixed ID identifiers instantly. Combine custom prefixes with random suffixes for categorized, namespaced IDs. Free online Prefixed ID generator.",
   alternates: {
-    canonical: "https://randomid.app/prefixed",
+    canonical: "https://randomid.pranitpatil.com/prefixed",
   },
   openGraph: {
     type: "website",
     locale: "en_US",
-    url: "https://randomid.app/prefixed",
+    url: "https://randomid.pranitpatil.com/prefixed",
     siteName: "Random ID Generator",
     title: "Prefixed ID Generator - Custom Prefix ID",
     description: "Generate Prefixed ID identifiers instantly. Combine custom prefixes with random suffixes for categorized, namespaced IDs. Free online Prefixed ID generator.",
@@ -37,7 +37,7 @@ const structuredData = {
   "@type": "WebApplication",
   name: "Prefixed ID Generator",
   description: "Generate Prefixed ID identifiers instantly. Combine custom prefixes with random suffixes for categorized, namespaced IDs. Free online Prefixed ID generator.",
-  url: "https://randomid.app/prefixed",
+  url: "https://randomid.pranitpatil.com/prefixed",
   applicationCategory: "DeveloperApplication",
   operatingSystem: "Any",
   offers: {

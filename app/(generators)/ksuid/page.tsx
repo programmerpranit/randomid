@@ -5,12 +5,12 @@ export const metadata: Metadata = {
   title: "KSUID Generator - K-Sortable Unique ID",
   description: "Generate KSUID (K-Sortable Unique Identifier) instantly. 27-character sortable identifiers with timestamp component. Free online KSUID generator.",
   alternates: {
-    canonical: "https://randomid.app/ksuid",
+    canonical: "https://randomid.pranitpatil.com/ksuid",
   },
   openGraph: {
     type: "website",
     locale: "en_US",
-    url: "https://randomid.app/ksuid",
+    url: "https://randomid.pranitpatil.com/ksuid",
     siteName: "Random ID Generator",
     title: "KSUID Generator - K-Sortable Unique ID",
     description: "Generate KSUID (K-Sortable Unique Identifier) instantly. 27-character sortable identifiers with timestamp component. Free online KSUID generator.",
@@ -37,7 +37,7 @@ const structuredData = {
   "@type": "WebApplication",
   name: "KSUID Generator",
   description: "Generate KSUID (K-Sortable Unique Identifier) instantly. 27-character sortable identifiers with timestamp component. Free online KSUID generator.",
-  url: "https://randomid.app/ksuid",
+  url: "https://randomid.pranitpatil.com/ksuid",
   applicationCategory: "DeveloperApplication",
   operatingSystem: "Any",
   offers: {

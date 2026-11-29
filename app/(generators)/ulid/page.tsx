@@ -5,12 +5,12 @@ export const metadata: Metadata = {
   title: "ULID Generator - Sortable Unique ID",
   description: "Generate ULID (Universally Unique Lexicographically Sortable Identifier) instantly. Sortable, URL-safe, 128-bit identifiers perfect for database keys. Free online ULID generator.",
   alternates: {
-    canonical: "https://randomid.app/ulid",
+    canonical: "https://randomid.pranitpatil.com/ulid",
   },
   openGraph: {
     type: "website",
     locale: "en_US",
-    url: "https://randomid.app/ulid",
+    url: "https://randomid.pranitpatil.com/ulid",
     siteName: "Random ID Generator",
     title: "ULID Generator - Sortable Unique ID",
     description: "Generate ULID (Universally Unique Lexicographically Sortable Identifier) instantly. Sortable, URL-safe, 128-bit identifiers perfect for database keys. Free online ULID generator.",
@@ -37,7 +37,7 @@ const structuredData = {
   "@type": "WebApplication",
   name: "ULID Generator",
   description: "Generate ULID (Universally Unique Lexicographically Sortable Identifier) instantly. Sortable, URL-safe, 128-bit identifiers perfect for database keys. Free online ULID generator.",
-  url: "https://randomid.app/ulid",
+  url: "https://randomid.pranitpatil.com/ulid",
   applicationCategory: "DeveloperApplication",
   operatingSystem: "Any",
   offers: {

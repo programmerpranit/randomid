@@ -5,12 +5,12 @@ export const metadata: Metadata = {
   title: "GUID Generator - Globally Unique Identifier",
   description: "Generate GUID (Globally Unique Identifier) instantly. Microsoft's term for UUID, commonly used in Windows development. Free online GUID generator.",
   alternates: {
-    canonical: "https://randomid.app/guid",
+    canonical: "https://randomid.pranitpatil.com/guid",
   },
   openGraph: {
     type: "website",
     locale: "en_US",
-    url: "https://randomid.app/guid",
+    url: "https://randomid.pranitpatil.com/guid",
     siteName: "Random ID Generator",
     title: "GUID Generator - Globally Unique Identifier",
     description: "Generate GUID (Globally Unique Identifier) instantly. Microsoft's term for UUID, commonly used in Windows development. Free online GUID generator.",
@@ -37,7 +37,7 @@ const structuredData = {
   "@type": "WebApplication",
   name: "GUID Generator",
   description: "Generate GUID (Globally Unique Identifier) instantly. Microsoft's term for UUID, commonly used in Windows development. Free online GUID generator.",
-  url: "https://randomid.app/guid",
+  url: "https://randomid.pranitpatil.com/guid",
   applicationCategory: "DeveloperApplication",
   operatingSystem: "Any",
   offers: {

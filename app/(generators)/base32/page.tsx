@@ -5,12 +5,12 @@ export const metadata: Metadata = {
   title: "Base32 ID Generator - Base32 Encoded Random Bytes",
   description: "Generate Base32-encoded random identifiers instantly. Case-insensitive, human-readable encoding. Free online Base32 ID generator.",
   alternates: {
-    canonical: "https://randomid.app/base32",
+    canonical: "https://randomid.pranitpatil.com/base32",
   },
   openGraph: {
     type: "website",
     locale: "en_US",
-    url: "https://randomid.app/base32",
+    url: "https://randomid.pranitpatil.com/base32",
     siteName: "Random ID Generator",
     title: "Base32 ID Generator - Base32 Encoded Random Bytes",
     description: "Generate Base32-encoded random identifiers instantly. Case-insensitive, human-readable encoding. Free online Base32 ID generator.",
@@ -37,7 +37,7 @@ const structuredData = {
   "@type": "WebApplication",
   name: "Base32 ID Generator",
   description: "Generate Base32-encoded random identifiers instantly. Case-insensitive, human-readable encoding. Free online Base32 ID generator.",
-  url: "https://randomid.app/base32",
+  url: "https://randomid.pranitpatil.com/base32",
   applicationCategory: "DeveloperApplication",
   operatingSystem: "Any",
   offers: {

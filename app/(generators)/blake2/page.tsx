@@ -5,12 +5,12 @@ export const metadata: Metadata = {
   title: "Blake2 ID Generator - Blake2 Hash Identifier",
   description: "Generate Blake2 hash-based identifiers instantly. Fast cryptographic hash function optimized for speed. Free online Blake2 ID generator.",
   alternates: {
-    canonical: "https://randomid.app/blake2",
+    canonical: "https://randomid.pranitpatil.com/blake2",
   },
   openGraph: {
     type: "website",
     locale: "en_US",
-    url: "https://randomid.app/blake2",
+    url: "https://randomid.pranitpatil.com/blake2",
     siteName: "Random ID Generator",
     title: "Blake2 ID Generator - Blake2 Hash Identifier",
     description: "Generate Blake2 hash-based identifiers instantly. Fast cryptographic hash function optimized for speed. Free online Blake2 ID generator.",
@@ -37,7 +37,7 @@ const structuredData = {
   "@type": "WebApplication",
   name: "Blake2 ID Generator",
   description: "Generate Blake2 hash-based identifiers instantly. Fast cryptographic hash function optimized for speed. Free online Blake2 ID generator.",
-  url: "https://randomid.app/blake2",
+  url: "https://randomid.pranitpatil.com/blake2",
   applicationCategory: "DeveloperApplication",
   operatingSystem: "Any",
   offers: {

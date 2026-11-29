@@ -5,12 +5,12 @@ export const metadata: Metadata = {
   title: "UUID v2 Generator - DCE Security UUID",
   description: "Generate UUID v2 (DCE Security) identifiers. POSIX UID/GID based UUIDs (rarely used). Free online UUID v2 generator.",
   alternates: {
-    canonical: "https://randomid.app/uuid/v2",
+    canonical: "https://randomid.pranitpatil.com/uuid/v2",
   },
   openGraph: {
     type: "website",
     locale: "en_US",
-    url: "https://randomid.app/uuid/v2",
+    url: "https://randomid.pranitpatil.com/uuid/v2",
     siteName: "Random ID Generator",
     title: "UUID v2 Generator - DCE Security UUID",
     description: "Generate UUID v2 (DCE Security) identifiers. POSIX UID/GID based UUIDs (rarely used). Free online UUID v2 generator.",
@@ -37,7 +37,7 @@ const structuredData = {
   "@type": "WebApplication",
   name: "UUID v2 Generator",
   description: "Generate UUID v2 (DCE Security) identifiers. POSIX UID/GID based UUIDs (rarely used). Free online UUID v2 generator.",
-  url: "https://randomid.app/uuid/v2",
+  url: "https://randomid.pranitpatil.com/uuid/v2",
   applicationCategory: "DeveloperApplication",
   operatingSystem: "Any",
   offers: {

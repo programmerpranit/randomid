@@ -17,7 +17,7 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://randomid.app"),
+  metadataBase: new URL("https://randomid.pranitpatil.com"),
   title: {
     default: "Random ID Generator - UUID, CUID, GUID, NanoID & More",
     template: "%s | Random ID Generator",
